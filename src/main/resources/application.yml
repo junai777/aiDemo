@@ -1,0 +1,16 @@
+spring:
+  ai:
+    deepseek:
+        api-key: sk-ede2e0e442f04e72b42007e9598d5367
+  datasource:
+    url: jdbc:mysql://localhost:3306/wja?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: 52013143344g=  # 你的MySQL密码
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# mybatis 配置
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.example.aidemo.entity
+  configuration:
+    map-underscore-to-camel-case: true  # 关键！开启下划线→驼峰自动映射
